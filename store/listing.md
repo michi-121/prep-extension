@@ -67,12 +67,12 @@ payment, health or location data.
 **Confirm:** Data isn't sold, isn't used or passed on for anything but the single purpose, and
 isn't used to decide about credit.
 
-**Privacy policy:** https://github.com/gaggi32/prep-extension/blob/main/PRIVACY.md (only
+**Privacy policy:** https://github.com/michi-121/prep-extension/blob/main/PRIVACY.md (only
 works once the repo is public)
 
 ## Notes for the review
 
 > The extension needs the Prep desktop app, version 0.6.0 or newer, from
-> https://github.com/gaggi32/prep/releases. In Prep, open Settings → browser extension and
+> https://github.com/michi-121/prep/releases. In Prep, open Settings → browser extension and
 > follow the steps. Asking also needs Claude Code with a Claude account. Without Prep, you can
 > test adding pages on any public website with the + button.

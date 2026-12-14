@@ -35,7 +35,7 @@ A store version would probably get an id of its own. It has to be in `RELEASED`,
 Prep, **before** that version is published.
 
 ### 4. Create the repo
-Create `gaggi32/prep-extension` as **private** and push `main`. Then:
+Create `michi-121/prep-extension` as **private** and push `main`. Then:
 - **Settings → Environments → New environment** `release`: allow only tags `v*`, and add yourself
   as a required reviewer. (On a free account, some of this needs a public repo. In that case,
   add the secrets only after making it public.)

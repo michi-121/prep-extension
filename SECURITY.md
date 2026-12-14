@@ -42,4 +42,4 @@ Only the newest release gets fixes.
   safe. Claude works on packs without a shell or network tools.
 
 The full threat model is in Prep's
-[docs/EXTENSION.md](https://github.com/gaggi32/prep/blob/main/docs/EXTENSION.md).
+[docs/EXTENSION.md](https://github.com/michi-121/prep/blob/main/docs/EXTENSION.md).

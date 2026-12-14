@@ -1,6 +1,6 @@
 # Collect for Prep
 
-The browser extension for [Prep](https://github.com/gaggi32/prep). Say which course materials
+The browser extension for [Prep](https://github.com/michi-121/prep). Say which course materials
 you need from a website, also one where you are signed in, and add them to Prep on your
 computer. It is made for Google Chrome and Microsoft Edge on Windows and macOS. Brave, Vivaldi,
 Opera and Chromium can be chosen too. Firefox and Safari don't work.
