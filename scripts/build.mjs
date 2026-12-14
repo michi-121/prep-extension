@@ -54,7 +54,7 @@ const shared = {
   legalComments: 'none',
   charset: 'utf8',
   logLevel: 'warning',
-  define: { PREP_HOST: JSON.stringify(isRelease ? 'com.gaggi32.prep' : target === 'test' ? 'com.gaggi32.prep.test' : 'com.gaggi32.prep.dev') },
+  define: { PREP_HOST: JSON.stringify(isRelease ? 'com.michi_121.prep' : target === 'test' ? 'com.michi_121.prep.test' : 'com.michi_121.prep.dev') },
 };
 await build({
   ...shared,

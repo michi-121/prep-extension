@@ -8,7 +8,7 @@ extension ── native messaging ── helper ── named pipe (Windows) or s
 ```
 
 Each message is a 32-bit length in the computer's byte order, then JSON in UTF-8, 1 MiB at
-most both ways. The host is `com.gaggi32.prep` (development: `com.gaggi32.prep.dev`). The helper
+most both ways. The host is `com.michi_121.prep` (development: `com.michi_121.prep.dev`). The helper
 checks the caller's origin, then first sends Prep `{"bridge":1,"origin":"chrome-extension://<id>/"}`
 and passes all other messages on. It answers itself only with `wrong_origin`,
 `prep_unavailable` or `internal`.

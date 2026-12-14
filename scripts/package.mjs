@@ -64,7 +64,7 @@ function check(dir, target) {
     found('a folder of a computer', /[A-Za-z]:[\\/]+(Users|dev)[\\/]|\/(Users|home)\/\w/);
     found('a key', /-----BEGIN|secret key/i);
     found('an e-mail address', /[\w.+-]+@[\w-]+\.[a-z]{2,}/i);
-    found('the development or test host', /com\.gaggi32\.prep\.(dev|test)/);
+    found('the development or test host', /com\.michi_121\.prep\.(dev|test)/);
     // Examples in texts are fine; a server to talk to is not.
     for (const [url] of text.matchAll(/https?:\/\/[a-z0-9][\w.-]*\.[a-z]{2,}/gi)) {
       if (!/^https?:\/\/www\.w3\.org$/.test(url)) bad(`${name} has the address ${url}`);

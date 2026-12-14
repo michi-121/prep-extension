@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import puppeteer from 'puppeteer';
 
-const HOST = 'com.gaggi32.prep.test';
+const HOST = 'com.michi_121.prep.test';
 const dir = fs.mkdtempSync('/tmp/native-');
 
 /** A throwaway identity. Its private half is never kept. */
